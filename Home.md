@@ -9,3 +9,4 @@ Also we support some more types which can be trivially converted to the ones ava
 * `Restrictions` contains several other new methods. E.g. related to matching on attributes (so it is not necessary to prepend an `@` to attribute names)
 * The criteria object can also be created with a fluent builder.
 * `nl.vpro.jcr.criteria.query.criterion.MatchMode` has been converted to an `enum`
+* A `AdvancedResultImpl` can be iterated multiple times. This will result in going back to jackrabbit.
