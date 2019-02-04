@@ -8,3 +8,4 @@ Version 2.0 will be largely compatible with 1.2. Some minor API-changes will be 
 Also we support some more types which can be trivially converted to the ones available in JCR, e.g. types from `java.time`. 
 * `Restrictions` contains several other new methods. E.g. related to matching on attributes (so it is not necessary to prepend an `@` to attribute names)
 * The criteria object can also be created with a fluent builder.
+* `nl.vpro.jcr.criteria.query.criterion.MatchMode` has been converted to an `enum`
