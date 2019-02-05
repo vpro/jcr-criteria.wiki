@@ -10,3 +10,4 @@ Also we support some more types which can be trivially converted to the ones ava
 * The criteria object can also be created with a fluent builder.
 * `nl.vpro.jcr.criteria.query.criterion.MatchMode` has been converted to an `enum`
 * A `AdvancedResultImpl` can be iterated multiple times. This will result in going back to jackrabbit.
+* `AdvancedResult#getItems` is not `Iterable` any more. It is an `Iterator`. `AdvancedResult` itself is `Iterable`.
